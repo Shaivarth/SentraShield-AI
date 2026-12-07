@@ -1,0 +1,25 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Environment variables & local databases
+.env
+backend/.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

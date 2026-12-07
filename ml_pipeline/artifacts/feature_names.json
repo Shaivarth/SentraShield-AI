@@ -1,0 +1,22 @@
+[
+  "url_length",
+  "domain_length",
+  "subdomain_count",
+  "dot_count",
+  "hyphen_count",
+  "special_char_count",
+  "digit_count",
+  "has_ip_address",
+  "suspicious_keyword_count",
+  "is_https",
+  "path_length",
+  "path_depth",
+  "query_length",
+  "query_param_count",
+  "query_special_count",
+  "url_entropy",
+  "domain_entropy",
+  "digit_ratio",
+  "letter_ratio",
+  "special_char_ratio"
+]
